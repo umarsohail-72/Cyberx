@@ -1,0 +1,368 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CyberX is an interactive cybersecurity learning platform with 7 structured modules, 70 MCQs, cryptography tools, security resources, and digital forensics." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://cyberx-eight.vercel.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cyberx-eight.vercel.app/" />
+  <meta property="og:description" content="CyberX is an interactive cybersecurity learning platform with 7 structured modules, 70 MCQs, cryptography tools, security resources, and digital forensics." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <title>CyberX | Understand Cyber Threats. Master Digital Security.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/crypto.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/cursor.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- 3. Header and Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><i class="fa-solid fa-shield-halved"></i> Cyber<span class="accent">X</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link active" title="Home"><i class="fa-solid fa-house"></i></a>
+        <a href="learn.html" class="nav-link">Learn</a>
+        <a href="threats.html" class="nav-link">Threats</a>
+        <a href="crypto.html" class="nav-link">Crypto</a>
+        <a href="tools.html" class="nav-link">Tools</a>
+        <a href="forensics.html" class="nav-link">Forensics</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:0.32rem 0.65rem; font-size:0.74rem; white-space:nowrap;" title="Visit Air University Islamabad"><i class="fa-solid fa-building-columns"></i> Visit AU</a>
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="globalSearchInput" class="search-input" placeholder="Search..." autocomplete="off" />
+          <div id="globalSearchResults" class="search-results-dropdown"></div>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="Toggle Dark/Light Mode"><i class="fa-solid fa-moon"></i></button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" title="Menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="fade-in-up">
+    <!-- 4. Hero Section -->
+    <section class="hero">
+      <div style="position:relative; z-index:2;">
+        <span class="section-tag">YOUR CYBERSECURITY LEARNING PLATFORM</span>
+        <h1 class="hero-title">Understand Cyber Threats. <span>Master Digital Security.</span></h1>
+        <p class="hero-desc">
+          Explore the world of cybersecurity through structured lessons, interactive quizzes, essential security tools and digital forensics resources. Build your knowledge and develop a stronger understanding of the digital world.
+        </p>
+        <div class="hero-cta" style="margin-bottom:1rem;">
+          <a href="learn.html" class="btn btn-primary">Start Learning <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#categories" class="btn btn-outline">Explore Topics</a>
+        </div>
+        <p class="mono" style="font-size:0.82rem; color:var(--electric-cyan);">Learn the fundamentals. Understand the risks. Explore digital defense.</p>
+      </div>
+      <div class="hero-shield-card">
+        <i class="fa-solid fa-shield-halved hero-shield-icon"></i>
+        <h3 style="margin-bottom:0.4rem;">CyberX Defense Hub</h3>
+        <p class="card-text" style="margin-bottom:0.85rem;">7 Modules â€¢ 70 MCQs â€¢ Interactive Tools â€¢ Digital Forensics</p>
+        <span id="homeProgressBadge" class="badge badge-emerald" style="display:none;"></span>
+      </div>
+    </section>
+
+    <p class="mono" style="text-align:center; font-size:0.82rem; color:var(--text-muted); margin:-0.5rem 0 1.25rem;">An Academic Web Development Project | <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer">Air University</a> – <a href="https://sk.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="badge badge-emerald" style="font-size:0.78rem; padding:0.25rem 0.7rem;">Bahu Campus ↗</a></p>
+
+    <!-- 5. Platform Overview Statistics -->
+    <section class="stats-bar">
+      <div class="stat-item"><div class="stat-num" data-target="7">7</div><div class="stat-label">Learning Modules</div></div>
+      <div class="stat-item"><div class="stat-num" data-target="70">70</div><div class="stat-label">MCQ Questions</div></div>
+      <div class="stat-item"><div class="stat-num" data-target="8" data-suffix="+">8+</div><div class="stat-label">Learning Areas</div></div>
+      <div class="stat-item"><div class="stat-num" data-target="6" data-suffix="+">6+</div><div class="stat-label">Resource Categories</div></div>
+    </section>
+
+    <!-- 6. Explore Learning Categories (8 Cards) -->
+    <section class="section" id="categories">
+      <div class="section-header">
+        <span class="section-tag">Learning Areas</span>
+        <h2 class="section-title">Explore the World of Cybersecurity</h2>
+        <p class="section-subtitle">Discover essential cybersecurity concepts and build your understanding step by step.</p>
+      </div>
+      <div class="grid-4">
+        <a href="module-01.html" class="card"><div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div><div class="card-title">Cybersecurity Fundamentals</div><p class="card-text">Understand cybersecurity principles, security models and digital protection.</p></a>
+        <a href="threats.html" class="card"><div class="card-icon"><i class="fa-solid fa-bug"></i></div><div class="card-title">Cyber Threats</div><p class="card-text">Explore malware, phishing, vulnerabilities, attack vectors and security risks.</p></a>
+        <a href="networking.html" class="card"><div class="card-icon"><i class="fa-solid fa-network-wired"></i></div><div class="card-title">Network Security</div><p class="card-text">Learn about networks, protocols, firewalls, VPNs and network protection.</p></a>
+        <a href="crypto.html" class="card"><div class="card-icon"><i class="fa-solid fa-lock"></i></div><div class="card-title">Cryptography</div><p class="card-text">Discover encryption, hashing, digital signatures and cryptographic principles.</p></a>
+        <a href="module-06.html" class="card"><div class="card-icon"><i class="fa-solid fa-globe"></i></div><div class="card-title">Web Security</div><p class="card-text">Understand web application security, vulnerabilities and secure development.</p></a>
+        <a href="module-07.html" class="card"><div class="card-icon"><i class="fa-solid fa-user-shield"></i></div><div class="card-title">Digital Privacy</div><p class="card-text">Explore data protection, online privacy, anonymity and security awareness.</p></a>
+        <a href="tools.html" class="card"><div class="card-icon"><i class="fa-solid fa-toolbox"></i></div><div class="card-title">Security Tools</div><p class="card-text">Discover essential cybersecurity tools and their educational applications.</p></a>
+        <a href="forensics.html" class="card"><div class="card-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div><div class="card-title">Digital Forensics</div><p class="card-text">Understand digital evidence, forensic investigation and chain of custody.</p></a>
+      </div>
+    </section>
+
+    <!-- 7. Featured Learning Modules (7 Cards) -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Structured Curriculum</span>
+        <h2 class="section-title">Start Your Cybersecurity Learning Journey</h2>
+        <p class="section-subtitle">Follow a structured learning path designed to help you understand cybersecurity from the fundamentals to important security concepts.</p>
+      </div>
+      <div class="grid-3" style="margin-bottom:1.5rem;">
+        <div class="card"><div class="card-title">01. Introduction to Cybersecurity <span class="badge">Beginner</span></div><p class="card-text" style="margin-bottom:1rem;">Fundamentals, pillars, and why cybersecurity matters.</p><a href="module-01.html" class="btn btn-outline">Start Module</a></div>
+        <div class="card"><div class="card-title">02. CIA Triad and AAA <span class="badge">Beginner</span></div><p class="card-text" style="margin-bottom:1rem;">Confidentiality, Integrity, Availability, and AAA.</p><a href="learn.html" class="btn btn-outline">View in LMS</a></div>
+        <div class="card"><div class="card-title">03. Threats, Vulnerabilities &amp; Risks <span class="badge">Beginner</span></div><p class="card-text" style="margin-bottom:1rem;">Threat landscape, phishing, and ransomware.</p><a href="learn.html" class="btn btn-outline">View in LMS</a></div>
+        <div class="card"><div class="card-title">04. Network Security <span class="badge">Intermediate</span></div><p class="card-text" style="margin-bottom:1rem;">Firewalls, VPNs, and IDS/IPS protection.</p><a href="learn.html" class="btn btn-outline">View in LMS</a></div>
+        <div class="card"><div class="card-title">05. Information Security &amp; Crypto <span class="badge">Intermediate</span></div><p class="card-text" style="margin-bottom:1rem;">Symmetric, asymmetric encryption, and hashing.</p><a href="learn.html" class="btn btn-outline">View in LMS</a></div>
+        <div class="card"><div class="card-title">06. Web Security Basics <span class="badge">Intermediate</span></div><p class="card-text" style="margin-bottom:1rem;">SQLi, XSS, and HTTPS web protection.</p><a href="learn.html" class="btn btn-outline">View in LMS</a></div>
+        <div class="card"><div class="card-title">07. Digital Privacy &amp; Forensics <span class="badge">Beginner</span></div><p class="card-text" style="margin-bottom:1rem;">Passwords, MFA, cyber laws, and forensics.</p><a href="learn.html" class="btn btn-outline">View in LMS</a></div>
+      </div>
+      <a href="learn.html" class="btn btn-primary">Explore All Modules <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+
+    <!-- 8. Understand Cyber Threats (6 Cards) -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Threat Awareness</span>
+        <h2 class="section-title">Know the Threats. Understand the Risks.</h2>
+        <p class="section-subtitle">Explore common cybersecurity threats and learn how they affect individuals, organizations and digital systems.</p>
+      </div>
+      <div class="grid-3" style="margin-bottom:1.5rem;">
+        <div class="card"><div class="card-title">Malware</div><p class="card-text" style="margin-bottom:0.85rem;">Software designed to damage or gain unauthorized access.</p><a href="threats.html#malware">Learn More â†’</a></div>
+        <div class="card"><div class="card-title">Phishing</div><p class="card-text" style="margin-bottom:0.85rem;">Deceptive messages tricking users into revealing credentials.</p><a href="threats.html#phishing">Learn More â†’</a></div>
+        <div class="card"><div class="card-title">Ransomware</div><p class="card-text" style="margin-bottom:0.85rem;">Malware that encrypts files and demands ransom.</p><a href="threats.html">Learn More â†’</a></div>
+        <div class="card"><div class="card-title">Social Engineering</div><p class="card-text" style="margin-bottom:0.85rem;">Manipulating human psychology to bypass security.</p><a href="threats.html#social-engineering">Learn More â†’</a></div>
+        <div class="card"><div class="card-title">Denial-of-Service</div><p class="card-text" style="margin-bottom:0.85rem;">Flooding servers with traffic to disrupt availability.</p><a href="threats.html#dos-ddos">Learn More â†’</a></div>
+        <div class="card"><div class="card-title">Insider Threats</div><p class="card-text" style="margin-bottom:0.85rem;">Security risks originating from within an organization.</p><a href="threats.html#insider-threats">Learn More â†’</a></div>
+      </div>
+      <a href="threats.html" class="btn btn-outline">Explore All Threats <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+
+    <!-- 9. Cryptography Spotlight -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Cryptography</span>
+        <h2 class="section-title">Protect Information Through Cryptography</h2>
+        <p class="section-subtitle">Discover how encryption, hashing and digital signatures help protect information and establish trust in digital communication.</p>
+      </div>
+      <div class="grid-3" style="margin-bottom:1.25rem;">
+        <div class="card"><div class="card-title">Symmetric Encryption</div><p class="card-text">Uses one shared secret key (e.g., AES) for fast bulk encryption.</p></div>
+        <div class="card"><div class="card-title">Asymmetric Encryption</div><p class="card-text">Uses Public &amp; Private key pairs (e.g., RSA, ECC) for secure exchange.</p></div>
+        <div class="card"><div class="card-title">Hash Functions</div><p class="card-text">One-way digests (e.g., SHA-256) that verify data integrity.</p></div>
+      </div>
+      <div class="crypto-flow" style="margin-bottom:1.25rem;">
+        <span class="flow-step">Plaintext</span><span class="flow-arrow">â†’</span>
+        <span class="flow-step">Encryption</span><span class="flow-arrow">â†’</span>
+        <span class="flow-step">Ciphertext</span><span class="flow-arrow">â†’</span>
+        <span class="flow-step">Decryption</span><span class="flow-arrow">â†’</span>
+        <span class="flow-step">Plaintext</span>
+      </div>
+      <a href="crypto.html" class="btn btn-outline">Explore Cryptography <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+
+    <!-- 10. Cybersecurity Tools Section -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Industry Arsenal</span>
+        <h2 class="section-title">Explore the Industry Arsenal</h2>
+        <p class="section-subtitle">Discover essential tools used in networking, security analysis, virtualization and digital investigation.</p>
+      </div>
+      <div class="grid-3" style="margin-bottom:1.5rem;">
+        <div class="card"><div class="card-title">Wireshark <span class="badge">Network Analysis</span></div><p class="card-text" style="margin-bottom:0.85rem;">Packet analyzer for inspecting network traffic.</p><a href="https://www.wireshark.org/" target="_blank" rel="noopener noreferrer">Official Website â†—</a></div>
+        <div class="card"><div class="card-title">Nmap <span class="badge">Scanning</span></div><p class="card-text" style="margin-bottom:0.85rem;">Network discovery and port auditing utility.</p><a href="https://nmap.org/" target="_blank" rel="noopener noreferrer">Official Website â†—</a></div>
+        <div class="card"><div class="card-title">Kali Linux <span class="badge">Security OS</span></div><p class="card-text" style="margin-bottom:0.85rem;">Linux distribution for security testing and forensics.</p><a href="https://www.kali.org/" target="_blank" rel="noopener noreferrer">Official Website â†—</a></div>
+        <div class="card"><div class="card-title">VirtualBox <span class="badge">Virtualization</span></div><p class="card-text" style="margin-bottom:0.85rem;">Hypervisor for isolated cybersecurity labs.</p><a href="https://www.virtualbox.org/" target="_blank" rel="noopener noreferrer">Official Website â†—</a></div>
+        <div class="card"><div class="card-title">Cisco Packet Tracer <span class="badge">Simulation</span></div><p class="card-text" style="margin-bottom:0.85rem;">Visual network simulation for routing and switching.</p><a href="https://www.netacad.com/courses/packet-tracer" target="_blank" rel="noopener noreferrer">Official Website â†—</a></div>
+        <div class="card"><div class="card-title">VirusTotal <span class="badge">Threat Intel</span></div><p class="card-text" style="margin-bottom:0.85rem;">Multi-engine file and URL reputation analysis.</p><a href="https://www.virustotal.com/" target="_blank" rel="noopener noreferrer">Official Website â†—</a></div>
+      </div>
+      <a href="tools.html" class="btn btn-outline">Explore All Security Tools <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+
+    <!-- 11. Digital Forensics Spotlight -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Digital Forensics</span>
+        <h2 class="section-title">Discover the Science of Digital Evidence</h2>
+        <p class="section-subtitle">Explore how digital forensic investigations help identify, preserve, examine and report digital evidence.</p>
+      </div>
+      <div class="forensics-h-timeline" style="margin-bottom:1.5rem;">
+        <div class="card"><div class="section-tag">01</div><strong>Identification</strong></div>
+        <div class="card"><div class="section-tag">02</div><strong>Preservation</strong></div>
+        <div class="card"><div class="section-tag">03</div><strong>Collection</strong></div>
+        <div class="card"><div class="section-tag">04</div><strong>Examination</strong></div>
+        <div class="card"><div class="section-tag">05</div><strong>Analysis</strong></div>
+        <div class="card"><div class="section-tag">06</div><strong>Reporting</strong></div>
+      </div>
+      <a href="forensics.html" class="btn btn-outline">Explore Digital Forensics <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+
+    <!-- 12. Learning Resources Section -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Trusted Sources</span>
+        <h2 class="section-title">Knowledge Starts With the Right Resources</h2>
+        <p class="section-subtitle">Access trusted cybersecurity documentation, academic research, learning guides and educational materials.</p>
+      </div>
+      <div class="grid-3" style="margin-bottom:1.5rem;">
+        <div class="card"><div class="card-title">NIST Framework <span class="badge">Standard</span></div><p class="card-text" style="margin-bottom:0.85rem;">Cybersecurity risk management guidance.</p><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">Visit Source â†—</a></div>
+        <div class="card"><div class="card-title">OWASP <span class="badge">Web Security</span></div><p class="card-text" style="margin-bottom:0.85rem;">Web application security projects and guides.</p><a href="https://owasp.org/" target="_blank" rel="noopener noreferrer">Visit Source â†—</a></div>
+        <div class="card"><div class="card-title">CISA <span class="badge">Defensive</span></div><p class="card-text" style="margin-bottom:0.85rem;">Cybersecurity guidance, alerts, and resources.</p><a href="https://www.cisa.gov/" target="_blank" rel="noopener noreferrer">Visit Source â†—</a></div>
+        <div class="card"><div class="card-title">MITRE ATT&amp;CK <span class="badge">Knowledge Base</span></div><p class="card-text" style="margin-bottom:0.85rem;">Adversary tactics and techniques reference.</p><a href="https://attack.mitre.org/" target="_blank" rel="noopener noreferrer">Visit Source â†—</a></div>
+        <div class="card"><div class="card-title">Cisco NetAcad <span class="badge">Networking</span></div><p class="card-text" style="margin-bottom:0.85rem;">Networking and cybersecurity learning resources.</p><a href="https://www.netacad.com/" target="_blank" rel="noopener noreferrer">Visit Source â†—</a></div>
+        <div class="card"><div class="card-title">Google Scholar <span class="badge">Research</span></div><p class="card-text" style="margin-bottom:0.85rem;">Academic cybersecurity papers and journals.</p><a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer">Visit Source â†—</a></div>
+      </div>
+      <a href="resources.html" class="btn btn-outline">Explore All Resources <i class="fa-solid fa-arrow-right"></i></a>
+    </section>
+
+    <!-- 13. Why Choose CyberX? -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Platform Benefits</span>
+        <h2 class="section-title">Why Learn With CyberX?</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-title">Structured Learning</div><p class="card-text">Organized cybersecurity modules.</p></div>
+        <div class="card"><div class="card-title">Beginner-Friendly Content</div><p class="card-text">Complex concepts explained in simple language.</p></div>
+        <div class="card"><div class="card-title">Interactive Quizzes</div><p class="card-text">Test your understanding with MCQs.</p></div>
+        <div class="card"><div class="card-title">Learning Progress</div><p class="card-text">Track completed modules and quiz performance.</p></div>
+        <div class="card"><div class="card-title">Trusted Resources</div><p class="card-text">Explore official documentation and educational materials.</p></div>
+        <div class="card"><div class="card-title">Practical Understanding</div><p class="card-text">Connect theoretical knowledge with real-world security concepts.</p></div>
+      </div>
+    </section>
+
+    <!-- 14. Learning Journey Process -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Step-by-Step</span>
+        <h2 class="section-title">Your Journey Into Cybersecurity</h2>
+      </div>
+      <div class="grid-4">
+        <div class="card"><div class="section-tag">01 â€” Discover</div><p class="card-text">Explore cybersecurity fundamentals and understand the digital security landscape.</p></div>
+        <div class="card"><div class="section-tag">02 â€” Learn</div><p class="card-text">Study important concepts through structured learning modules.</p></div>
+        <div class="card"><div class="section-tag">03 â€” Test</div><p class="card-text">Attempt interactive quizzes and evaluate your understanding.</p></div>
+        <div class="card"><div class="section-tag">04 â€” Grow</div><p class="card-text">Review your results, improve your knowledge and explore advanced topics.</p></div>
+      </div>
+    </section>
+
+    <!-- 15. Cybersecurity Awareness Banner -->
+    <section class="section">
+      <div class="awareness-banner">
+        <div style="max-width:680px;">
+          <h2 style="font-size:1.75rem; margin-bottom:0.4rem;">Stay Aware. Stay Protected.</h2>
+          <p class="card-text">Cybersecurity is not just about technology. It is about understanding risks, protecting information and making responsible digital decisions.</p>
+        </div>
+        <a href="learn.html" class="btn btn-primary">Learn Cybersecurity <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <!-- 16. About CyberX Preview -->
+    <section class="section">
+      <div class="card" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1.5rem;">
+        <div style="max-width:680px;">
+          <span class="section-tag">About</span>
+          <h2 style="font-size:1.75rem; margin-bottom:0.4rem;">About CyberX</h2>
+          <p class="card-text" style="margin-bottom:0.75rem;">
+            CyberX is an educational platform designed to make cybersecurity easier to understand through structured lessons, interactive quizzes, trusted resources and essential security knowledge.
+          </p>
+          <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+            <span class="badge">Knowledge</span>
+            <span class="badge">Responsibility</span>
+            <span class="badge badge-emerald">Digital Awareness</span>
+          </div>
+        </div>
+        <a href="about.html" class="btn btn-outline">Discover CyberX <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <!-- 17. Connect With the Creator -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Creator</span>
+        <h2 class="section-title">Connect With Me</h2>
+        <p class="section-subtitle">Explore my technical work, development projects and professional journey.</p>
+      </div>
+      <div class="grid-4">
+        <a href="https://www.linkedin.com/in/abdur-rehman-0a5655318" target="_blank" rel="noopener noreferrer" class="card"><div class="card-icon"><i class="fa-brands fa-linkedin-in"></i></div><div class="card-title">LinkedIn â†—</div><p class="card-text">Professional network</p></a>
+        <a href="https://github.com/Abdurrehmang-ithub" target="_blank" rel="noopener noreferrer" class="card"><div class="card-icon"><i class="fa-brands fa-github"></i></div><div class="card-title">GitHub â†—</div><p class="card-text">Projects &amp; repositories</p></a>
+        <a href="https://abdurrehman-portfolio-gamma.vercel.app/" target="_blank" rel="noopener noreferrer" class="card"><div class="card-icon"><i class="fa-solid fa-briefcase"></i></div><div class="card-title">Portfolio â†—</div><p class="card-text">Skills &amp; experience</p></a>
+        <a href="about.html#contact-section" class="card"><div class="card-icon"><i class="fa-solid fa-envelope"></i></div><div class="card-title">Email Contact</div><p class="card-text">Get in touch</p></a>
+      </div>
+    </section>
+
+    <!-- 18. Final Call to Action -->
+    <section class="section">
+      <div class="card" style="text-align:center; padding:2.75rem 1.5rem;">
+        <h2 style="font-size:2.1rem; margin-bottom:0.65rem;">Your Cybersecurity Journey Starts Here.</h2>
+        <p class="card-text" style="max-width:580px; margin:0 auto 1.5rem;">
+          Build your knowledge, understand digital threats and explore the technologies shaping cybersecurity.
+        </p>
+        <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
+          <a href="learn.html" class="btn btn-primary">Start Learning Now <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="resources.html" class="btn btn-outline">Explore Resources</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" title="Scroll to Top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- 19. Footer -->
+  <footer class="cyberx-footer">
+    <div class="footer-top-brand">
+      <div>
+        <div class="footer-brand-title"><i class="fa-solid fa-shield-halved"></i> CyberX</div>
+        <div class="footer-tagline">Learn. Understand. Secure. Defend.</div>
+      </div>
+      <p class="footer-brand-desc">
+        Explore cybersecurity concepts, understand digital threats, and develop the knowledge needed to navigate today's digital world safely.
+      </p>
+    </div>
+
+    <div class="footer-nav-grid">
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Cybersecurity</h4>
+        <ul class="footer-links">
+          <li><a href="threats.html">Threats</a></li>
+          <li><a href="crypto.html">Cryptography</a></li>
+          <li><a href="tools.html">Security Tools</a></li>
+          <li><a href="forensics.html">Digital Forensics</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.linkedin.com/in/abdur-rehman-0a5655318" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+          <li><a href="https://github.com/Abdurrehmang-ithub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a></li>
+          <li><a href="https://abdurrehman-portfolio-gamma.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-briefcase"></i> Portfolio</a></li>
+          <li><a href="mailto:[YOUR_EMAIL_ADDRESS]"><i class="fa-solid fa-envelope"></i> Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 CyberX. All rights reserved.</span>
+      <span><i class="fa-solid fa-shield-halved" style="color:#00d4ff;"></i> Developed as an Academic Project at <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer">Air University</a>, <a href="https://sk.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="badge badge-emerald">Bahu Campus, Shorkot Cantt ↗</a>.</span>
+    </div>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/search.js"></script>
+<script src="js/cursor.js"></script>
+</body>
+</html>

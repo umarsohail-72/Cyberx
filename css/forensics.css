@@ -1,0 +1,51 @@
+/* ==========================================================================
+   CyberX - Digital Forensics Page Stylesheet
+   ========================================================================== */
+
+.forensics-timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.15rem;
+  margin-top: 1.25rem;
+}
+
+.timeline-step {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--electric-cyan);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  position: relative;
+}
+
+.timeline-step-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--electric-cyan);
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.custody-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.custody-node {
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--electric-cyan);
+  font-weight: 600;
+}

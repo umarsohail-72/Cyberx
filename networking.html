@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <title>Networking Fundamentals | CyberX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/cursor.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><i class="fa-solid fa-shield-halved"></i> Cyber<span class="accent">X</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link" title="Home"><i class="fa-solid fa-house"></i></a>
+        <a href="learn.html" class="nav-link">Learn</a>
+        <a href="threats.html" class="nav-link">Threats</a>
+        <a href="crypto.html" class="nav-link">Crypto</a>
+        <a href="tools.html" class="nav-link">Tools</a>
+        <a href="forensics.html" class="nav-link">Forensics</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:0.32rem 0.65rem; font-size:0.74rem; white-space:nowrap;" title="Visit Air University Islamabad"><i class="fa-solid fa-building-columns"></i> Visit AU</a>
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="globalSearchInput" class="search-input" placeholder="Search..." autocomplete="off" />
+          <div id="globalSearchResults" class="search-results-dropdown"></div>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="Toggle Dark/Light Mode"><i class="fa-solid fa-moon"></i></button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" title="Menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="fade-in-up">
+    <div class="section-header">
+      <span class="section-tag">Network Architecture</span>
+      <h1 class="section-title">Networking Fundamentals &amp; OSI Model</h1>
+      <p class="section-subtitle">Understand core networking protocols and click any layer of the interactive OSI Model below.</p>
+    </div>
+
+    <div class="grid-3" style="margin-bottom:2.5rem;">
+      <div class="card"><div class="card-title">IP Addressing</div><p class="card-text">IPv4 (32-bit, e.g., 192.168.1.1) and IPv6 (128-bit) uniquely identify devices on a network.</p></div>
+      <div class="card"><div class="card-title">DNS &amp; DHCP</div><p class="card-text"><strong>DNS</strong> resolves domain names to IPs. <strong>DHCP</strong> automatically assigns IP addresses.</p></div>
+      <div class="card"><div class="card-title">HTTP vs HTTPS</div><p class="card-text">HTTP is plaintext; <strong>HTTPS</strong> encrypts traffic using TLS/SSL on Port 443.</p></div>
+      <div class="card"><div class="card-title">TCP/IP Model</div><p class="card-text">4-layer practical suite: Application, Transport, Internet, and Network Access.</p></div>
+      <div class="card"><div class="card-title">Network Topologies</div><p class="card-text"><strong>Star</strong>, <strong>Mesh</strong>, <strong>Bus</strong>, and <strong>Ring</strong> physical/logical layouts.</p></div>
+      <div class="card"><div class="card-title">Network Devices</div><p class="card-text">Routers (L3), Switches (L2), Firewalls, and Access Points.</p></div>
+    </div>
+
+    <h2 style="margin-bottom:0.5rem;">Interactive 7-Layer OSI Model</h2>
+    <div class="osi-container">
+      <div class="osi-stack" id="osiStack"></div>
+      <div class="osi-detail-panel" id="osiDetailPanel"></div>
+    </div>
+  </main>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" title="Scroll to Top"><i class="fa-solid fa-arrow-up"></i></button>
+  <footer class="cyberx-footer">
+    <div class="footer-top-brand">
+      <div>
+        <div class="footer-brand-title"><i class="fa-solid fa-shield-halved"></i> CyberX</div>
+        <div class="footer-tagline">Learn. Understand. Secure. Defend.</div>
+      </div>
+      <p class="footer-brand-desc">
+        Explore cybersecurity concepts, understand digital threats, and develop the knowledge needed to navigate today's digital world safely.
+      </p>
+    </div>
+
+    <div class="footer-nav-grid">
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Cybersecurity</h4>
+        <ul class="footer-links">
+          <li><a href="threats.html">Threats</a></li>
+          <li><a href="crypto.html">Cryptography</a></li>
+          <li><a href="tools.html">Security Tools</a></li>
+          <li><a href="forensics.html">Digital Forensics</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.linkedin.com/in/abdur-rehman-0a5655318" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+          <li><a href="https://github.com/Abdurrehmang-ithub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a></li>
+          <li><a href="https://abdurrehman-portfolio-gamma.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-briefcase"></i> Portfolio</a></li>
+          <li><a href="mailto:[YOUR_EMAIL_ADDRESS]"><i class="fa-solid fa-envelope"></i> Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 CyberX. All rights reserved.</span>
+      <span><i class="fa-solid fa-shield-halved" style="color:#00d4ff;"></i> Developed as an Academic Project at <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer">Air University</a>, <a href="https://sk.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="badge badge-emerald">Bahu Campus, Shorkot Cantt ↗</a>.</span>
+    </div>
+  </footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/search.js"></script>
+<script src="js/cursor.js"></script>
+</body>
+</html>

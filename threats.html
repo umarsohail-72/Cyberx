@@ -1,0 +1,285 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about cyber threats including malware, phishing, ransomware, DDoS, MitM, insider threats, social engineering, and zero-day vulnerabilities." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://cyberx-eight.vercel.app/threats.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cyberx-eight.vercel.app/threats.html" />
+  <meta property="og:description" content="Learn about cyber threats including malware, phishing, ransomware, DDoS, MitM, insider threats, social engineering, and zero-day vulnerabilities." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <title>Cyber Threats | CyberX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/quiz.css" />
+  <link rel="stylesheet" href="css/threats.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/cursor.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- Header / Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><i class="fa-solid fa-shield-halved"></i> Cyber<span class="accent">X</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link" title="Home"><i class="fa-solid fa-house"></i></a>
+        <a href="learn.html" class="nav-link">Learn</a>
+        <a href="threats.html" class="nav-link active">Threats</a>
+        <a href="crypto.html" class="nav-link">Crypto</a>
+        <a href="tools.html" class="nav-link">Tools</a>
+        <a href="forensics.html" class="nav-link">Forensics</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:0.32rem 0.65rem; font-size:0.74rem; white-space:nowrap;" title="Visit Air University Islamabad"><i class="fa-solid fa-building-columns"></i> Visit AU</a>
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="globalSearchInput" class="search-input" placeholder="Search..." autocomplete="off" />
+          <div id="globalSearchResults" class="search-results-dropdown"></div>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="Toggle Dark/Light Mode"><i class="fa-solid fa-moon"></i></button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" title="Menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="fade-in-up">
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div style="position:relative; z-index:2;">
+        <span class="section-tag">Threat Intelligence &amp; Defense</span>
+        <h1 class="hero-title">Understand Cyber Threats. <span>Stay One Step Ahead.</span></h1>
+        <p class="hero-desc">
+          Explore the world of cybersecurity threats, understand how they affect digital systems, and discover effective strategies to identify, prevent, and respond to security risks.
+        </p>
+        <div class="hero-cta">
+          <a href="#threat-categories" class="btn btn-primary">Explore Threats <i class="fa-solid fa-arrow-down"></i></a>
+          <a href="#threat-prevention" class="btn btn-outline">Learn Protection Methods</a>
+        </div>
+      </div>
+      <div class="threat-hero-visual" style="position:relative; z-index:2;">
+        <i class="fa-solid fa-shield-virus"></i>
+        <h3 style="margin-bottom:0.4rem;">Active Threat Awareness</h3>
+        <p class="card-text">8 Core Threat Categories • Defensive Strategies • Real-World Case Studies</p>
+      </div>
+    </section>
+
+    <!-- 2. What Are Cyber Threats? -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Introduction</span>
+        <h2 class="section-title">What Are Cyber Threats?</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Definition &amp; Why They Matter</div>
+          <p class="card-text">
+            A <strong>cyber threat</strong> is any potential malicious act or digital danger that seeks to damage data, steal information, or disrupt normal digital operations. Understanding them is essential because modern education, banking, and communication all rely on connected systems.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-title">Impact &amp; Common Examples</div>
+          <p class="card-text">
+            Individuals can suffer identity theft, account hijacking, or financial loss, while organizations face service downtime and data breaches. Common examples include <strong>malware, phishing, ransomware, DDoS attacks, and social engineering</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Cyber Threat Categories (8 Interactive Cards) -->
+    <section class="section" id="threat-categories">
+      <div class="section-header">
+        <span class="section-tag">Threat Library</span>
+        <h2 class="section-title">8 Core Cyber Threat Categories</h2>
+        <p class="section-subtitle">Click <strong>Learn More</strong> on any threat card to inspect its definition, system impact, educational example, warning signs, and prevention methods.</p>
+      </div>
+      <div class="grid-3" id="threatCategoriesGrid"></div>
+    </section>
+
+    <!-- 4. Threats vs Vulnerabilities vs Risks -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Core Distinction</span>
+        <h2 class="section-title">Threats vs Vulnerabilities vs Risks</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-skull-crossbones"></i></div>
+          <div class="card-title">Threat</div>
+          <p class="card-text" style="margin-bottom:0.6rem;">A potential danger that can harm a system.</p>
+          <p class="mono" style="font-size:0.8rem; color:var(--electric-cyan);">Example: A phishing email or ransomware program.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-unlock"></i></div>
+          <div class="card-title">Vulnerability</div>
+          <p class="card-text" style="margin-bottom:0.6rem;">A weakness in a system that could be exploited.</p>
+          <p class="mono" style="font-size:0.8rem; color:var(--electric-cyan);">Example: Unpatched software or a weak password.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-scale-unbalanced"></i></div>
+          <div class="card-title">Risk</div>
+          <p class="card-text" style="margin-bottom:0.6rem;">The possibility of loss or damage when a threat affects a vulnerability.</p>
+          <p class="mono" style="font-size:0.8rem; color:var(--electric-cyan);">Example: Data breach occurring when an attacker exploits an unpatched server.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Cyber Threat Prevention -->
+    <section class="section" id="threat-prevention">
+      <div class="section-header">
+        <span class="section-tag">Defense in Depth</span>
+        <h2 class="section-title">Cyber Threat Prevention</h2>
+      </div>
+      <div class="prevention-grid">
+        <div class="prevention-item"><i class="fa-solid fa-check-circle"></i><span>Strong and unique passwords</span></div>
+        <div class="prevention-item"><i class="fa-solid fa-check-circle"></i><span>Multi-Factor Authentication (MFA)</span></div>
+        <div class="prevention-item"><i class="fa-solid fa-check-circle"></i><span>Regular software updates</span></div>
+        <div class="prevention-item"><i class="fa-solid fa-check-circle"></i><span>Secure browsing practices (HTTPS)</span></div>
+        <div class="prevention-item"><i class="fa-solid fa-check-circle"></i><span>Trusted security software</span></div>
+        <div class="prevention-item"><i class="fa-solid fa-check-circle"></i><span>Regular offline data backups</span></div>
+        <div class="prevention-item"><i class="fa-solid fa-check-circle"></i><span>Secure Wi-Fi networks &amp; VPNs</span></div>
+        <div class="prevention-item"><i class="fa-solid fa-check-circle"></i><span>Access control (Least Privilege)</span></div>
+        <div class="prevention-item"><i class="fa-solid fa-check-circle"></i><span>Security awareness training</span></div>
+      </div>
+    </section>
+
+    <!-- 6. Famous Cybersecurity Incidents -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Case Studies</span>
+        <h2 class="section-title">Famous Cybersecurity Incidents</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">WannaCry <span class="badge">Ransomware</span></div>
+          <p class="card-text"><strong>What Happened:</strong> In 2017, WannaCry spread rapidly across unpatched Windows systems, encrypting files worldwide. <strong>Lesson:</strong> Apply critical OS security patches promptly and maintain offline backups.</p>
+        </div>
+        <div class="card">
+          <div class="card-title">Stuxnet <span class="badge">Industrial Malware</span></div>
+          <p class="card-text"><strong>What Happened:</strong> Discovered in 2010, Stuxnet targeted industrial control systems via infected USB drives. <strong>Lesson:</strong> Isolate critical infrastructure and restrict removable media.</p>
+        </div>
+        <div class="card">
+          <div class="card-title">Mirai <span class="badge">IoT Botnet</span></div>
+          <p class="card-text"><strong>What Happened:</strong> In 2016, Mirai infected smart cameras and routers using default factory passwords to launch massive DDoS attacks. <strong>Lesson:</strong> Always change default IoT credentials.</p>
+        </div>
+        <div class="card">
+          <div class="card-title">SolarWinds <span class="badge">Supply-Chain</span></div>
+          <p class="card-text"><strong>What Happened:</strong> In 2020, attackers compromised a trusted software update pipeline. <strong>Lesson:</strong> Verify software integrity, monitor network anomalies, and enforce zero-trust access.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Interactive Knowledge Check (5 MCQs) -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Knowledge Check</span>
+        <h2 class="section-title">Test Your Threat Awareness</h2>
+      </div>
+      <div class="quiz-box">
+        <div class="progress-track"><div class="progress-fill" id="threatQuizBar" style="width:20%"></div></div>
+        <div id="threatQuizContainer"></div>
+      </div>
+    </section>
+
+    <!-- 8. Related Learning Modules -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Continue Learning</span>
+        <h2 class="section-title">Related CyberX Learning Modules</h2>
+      </div>
+      <div class="grid-4">
+        <a href="module-01.html" class="card"><div class="card-title">Module 01</div><p class="card-text">Introduction to Cybersecurity</p></a>
+        <a href="module-02.html" class="card"><div class="card-title">Module 02</div><p class="card-text">CIA Triad and AAA</p></a>
+        <a href="module-03.html" class="card"><div class="card-title">Module 03</div><p class="card-text">Threats, Vulnerabilities &amp; Risks</p></a>
+        <a href="module-04.html" class="card"><div class="card-title">Module 04</div><p class="card-text">Network Security</p></a>
+        <a href="module-05.html" class="card"><div class="card-title">Module 05</div><p class="card-text">Information Security</p></a>
+        <a href="module-06.html" class="card"><div class="card-title">Module 06</div><p class="card-text">Web Security Basics</p></a>
+        <a href="module-07.html" class="card"><div class="card-title">Module 07</div><p class="card-text">Digital Privacy</p></a>
+      </div>
+    </section>
+
+    <!-- 9. Final CTA -->
+    <section class="section">
+      <div class="card" style="text-align:center; padding:2.5rem 1.5rem;">
+        <h2 style="font-size:2rem; margin-bottom:0.65rem;">Stay Aware. Stay Protected.</h2>
+        <p class="card-text" style="max-width:560px; margin:0 auto 1.5rem;">
+          Understanding cyber threats is the first step toward building a safer digital world.
+        </p>
+        <a href="learn.html" class="btn btn-primary">Start Learning <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Threat Detail Modal -->
+  <div id="threatDetailModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="threatModalBody">
+    <div class="modal-box">
+      <button id="closeThreatModal" class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="threatModalBody"></div>
+    </div>
+  </div>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" title="Scroll to Top"><i class="fa-solid fa-arrow-up"></i></button>
+  <footer class="cyberx-footer">
+    <div class="footer-top-brand">
+      <div>
+        <div class="footer-brand-title"><i class="fa-solid fa-shield-halved"></i> CyberX</div>
+        <div class="footer-tagline">Learn. Understand. Secure. Defend.</div>
+      </div>
+      <p class="footer-brand-desc">
+        Explore cybersecurity concepts, understand digital threats, and develop the knowledge needed to navigate today's digital world safely.
+      </p>
+    </div>
+
+    <div class="footer-nav-grid">
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Cybersecurity</h4>
+        <ul class="footer-links">
+          <li><a href="threats.html">Threats</a></li>
+          <li><a href="crypto.html">Cryptography</a></li>
+          <li><a href="tools.html">Security Tools</a></li>
+          <li><a href="forensics.html">Digital Forensics</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.linkedin.com/in/abdur-rehman-0a5655318" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+          <li><a href="https://github.com/Abdurrehmang-ithub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a></li>
+          <li><a href="https://abdurrehman-portfolio-gamma.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-briefcase"></i> Portfolio</a></li>
+          <li><a href="mailto:[YOUR_EMAIL_ADDRESS]"><i class="fa-solid fa-envelope"></i> Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 CyberX. All rights reserved.</span>
+      <span><i class="fa-solid fa-shield-halved" style="color:#00d4ff;"></i> Developed as an Academic Project at <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer">Air University</a>, <a href="https://sk.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="badge badge-emerald">Bahu Campus, Shorkot Cantt ↗</a>.</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/threats.js"></script>
+  <script src="js/search.js"></script>
+<script src="js/cursor.js"></script>
+</body>
+</html>

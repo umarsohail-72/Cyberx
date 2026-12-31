@@ -1,0 +1,318 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore digital forensics, evidence preservation, chain of custody, forensic tools, and investigation workflows on CyberX." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://cyberx-eight.vercel.app/forensics.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cyberx-eight.vercel.app/forensics.html" />
+  <meta property="og:description" content="Explore digital forensics, evidence preservation, chain of custody, forensic tools, and investigation workflows on CyberX." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <title>Digital Forensics | CyberX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/quiz.css" />
+  <link rel="stylesheet" href="css/forensics.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/cursor.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><i class="fa-solid fa-shield-halved"></i> Cyber<span class="accent">X</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link" title="Home"><i class="fa-solid fa-house"></i></a>
+        <a href="learn.html" class="nav-link">Learn</a>
+        <a href="threats.html" class="nav-link">Threats</a>
+        <a href="crypto.html" class="nav-link">Crypto</a>
+        <a href="tools.html" class="nav-link">Tools</a>
+        <a href="forensics.html" class="nav-link active">Forensics</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:0.32rem 0.65rem; font-size:0.74rem; white-space:nowrap;" title="Visit Air University Islamabad"><i class="fa-solid fa-building-columns"></i> Visit AU</a>
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="globalSearchInput" class="search-input" placeholder="Search..." autocomplete="off" />
+          <div id="globalSearchResults" class="search-results-dropdown"></div>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="Toggle Dark/Light Mode"><i class="fa-solid fa-moon"></i></button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" title="Menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="fade-in-up">
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div style="position:relative; z-index:2;">
+        <span class="section-tag">DIGITAL FORENSICS</span>
+        <h1 class="hero-title">Uncover Digital Evidence. <span>Discover the Truth.</span></h1>
+        <p class="hero-desc">
+          Explore the science of digital forensics, understand how digital evidence is identified and preserved, and learn the processes used to investigate cybersecurity incidents.
+        </p>
+        <div class="hero-cta">
+          <a href="#what-is-forensics" class="btn btn-primary">Explore Forensics <i class="fa-solid fa-arrow-down"></i></a>
+          <a href="#investigation-process" class="btn btn-outline">Learn Investigation Process</a>
+        </div>
+      </div>
+      <div class="card" style="position:relative; z-index:2; text-align:center; padding:2rem;">
+        <i class="fa-solid fa-magnifying-glass-chart" style="font-size:4rem; color:var(--electric-cyan); margin-bottom:1rem;"></i>
+        <h3 style="margin-bottom:0.4rem;">Forensic Investigation Lab</h3>
+        <p class="card-text">Evidence Preservation • Chain of Custody • Artifact Analysis</p>
+      </div>
+    </section>
+
+    <!-- 2. What Is Digital Forensics? -->
+    <section class="section" id="what-is-forensics">
+      <div class="section-header">
+        <span class="section-tag">Introduction</span>
+        <h2 class="section-title">What Is Digital Forensics?</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Definition &amp; Role in Cybersecurity</div>
+          <p class="card-text">
+            <strong>Digital forensics</strong> is the branch of forensic science focused on identifying, preserving, analyzing, and presenting digital evidence from computers, networks, mobile devices, and cloud systems in support of incident response and legal investigations.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-title">Real-World Educational Example</div>
+          <p class="card-text">
+            When suspicious login activity is reported on an employee's workstation, forensic investigators preserve the system's disk and memory, examine event logs and browser history, and reconstruct the timeline of events without altering original data.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Types of Digital Forensics (6 Cards) -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Specializations</span>
+        <h2 class="section-title">Types of Digital Forensics</h2>
+      </div>
+      <div class="grid-3" id="forensicTypesGrid"></div>
+    </section>
+
+    <!-- 4. Digital Forensics Investigation Process (7 Stages) -->
+    <section class="section" id="investigation-process">
+      <div class="section-header">
+        <span class="section-tag">Methodology</span>
+        <h2 class="section-title">Digital Forensics Investigation Process</h2>
+      </div>
+      <div class="forensics-timeline">
+        <div class="timeline-step"><div class="timeline-step-num">01 • IDENTIFICATION</div><strong>Identification</strong><p class="card-text">Identify the incident and potential digital evidence.</p></div>
+        <div class="timeline-step"><div class="timeline-step-num">02 • PRESERVATION</div><strong>Preservation</strong><p class="card-text">Protect evidence from modification or loss.</p></div>
+        <div class="timeline-step"><div class="timeline-step-num">03 • COLLECTION</div><strong>Collection / Acquisition</strong><p class="card-text">Collect or acquire evidence using authorized procedures.</p></div>
+        <div class="timeline-step"><div class="timeline-step-num">04 • EXAMINATION</div><strong>Examination</strong><p class="card-text">Examine collected evidence and identify relevant artifacts.</p></div>
+        <div class="timeline-step"><div class="timeline-step-num">05 • ANALYSIS</div><strong>Analysis</strong><p class="card-text">Interpret findings and establish relationships between events.</p></div>
+        <div class="timeline-step"><div class="timeline-step-num">06 • DOCUMENTATION</div><strong>Documentation</strong><p class="card-text">Record procedures, observations and findings.</p></div>
+        <div class="timeline-step"><div class="timeline-step-num">07 • REPORTING</div><strong>Reporting &amp; Presentation</strong><p class="card-text">Prepare a clear forensic report and present findings.</p></div>
+      </div>
+    </section>
+
+    <!-- 5. Digital Evidence (8 Categories) -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Artifacts</span>
+        <h2 class="section-title">Digital Evidence Categories</h2>
+      </div>
+      <div class="grid-4">
+        <div class="card"><div class="card-title">Documents &amp; Files</div><p class="card-text">User files, spreadsheets, and deleted-file artifacts.</p></div>
+        <div class="card"><div class="card-title">Emails &amp; Attachments</div><p class="card-text">Headers, sender metadata, and phishing payloads.</p></div>
+        <div class="card"><div class="card-title">System Logs</div><p class="card-text">OS login events, process starts, and error records.</p></div>
+        <div class="card"><div class="card-title">Network Logs</div><p class="card-text">Firewall, DNS, and packet capture (PCAP) records.</p></div>
+        <div class="card"><div class="card-title">Browser History</div><p class="card-text">Visited URLs, downloads, and cached artifacts.</p></div>
+        <div class="card"><div class="card-title">Mobile Records</div><p class="card-text">App data, call logs, and SMS/chat databases.</p></div>
+        <div class="card"><div class="card-title">Images &amp; Videos</div><p class="card-text">Media files and embedded EXIF metadata.</p></div>
+        <div class="card"><div class="card-title">Cloud Records</div><p class="card-text">Cloud access logs, API trails, and audit events.</p></div>
+      </div>
+    </section>
+
+    <!-- 6. Evidence Integrity & Chain of Custody -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Trust &amp; Verification</span>
+        <h2 class="section-title">Evidence Integrity &amp; Chain of Custody</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-title">Evidence Integrity</div><p class="card-text">Digital evidence must remain accurate and unchanged throughout an investigation to remain trustworthy.</p></div>
+        <div class="card"><div class="card-title">Cryptographic Hashing</div><p class="card-text">Hash functions (e.g., SHA-256) generate a unique fingerprint to prove evidence has not been altered.</p></div>
+        <div class="card"><div class="card-title">Chain of Custody</div><p class="card-text">Documented history of who collected, transferred, stored, and examined evidence, with dates and times.</p></div>
+      </div>
+      <div class="custody-flow">
+        <span class="custody-node">Evidence Identified</span><span>→</span>
+        <span class="custody-node">Collected</span><span>→</span>
+        <span class="custody-node">Documented</span><span>→</span>
+        <span class="custody-node">Transferred</span><span>→</span>
+        <span class="custody-node">Stored</span><span>→</span>
+        <span class="custody-node">Examined</span><span>→</span>
+        <span class="custody-node">Reported</span>
+      </div>
+    </section>
+
+    <!-- 7. Digital Forensics Tools -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Forensic Toolkit</span>
+        <h2 class="section-title">Digital Forensics Tools</h2>
+      </div>
+      <div class="grid-3" id="forensicToolsGrid"></div>
+    </section>
+
+    <!-- 8. Forensic Investigation Scenario -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Case Study</span>
+        <h2 class="section-title">Investigating a Suspicious Email</h2>
+        <p class="section-subtitle">An employee receives an unexpected email containing a suspicious attachment. The organization's security team reports the incident for investigation.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">High-Level Investigation Steps</div>
+          <ol class="card-text" style="padding-left:1.2rem; line-height:1.85;">
+            <li>Identify the suspicious email.</li>
+            <li>Preserve the original email and relevant records.</li>
+            <li>Examine email headers and metadata.</li>
+            <li>Review available security logs.</li>
+            <li>Analyze relevant evidence in an authorized environment.</li>
+            <li>Document findings and prepare an investigation report.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <div class="card-title">Investigation Outcome</div>
+          <p class="card-text">
+            Properly preserved and documented evidence helps investigators determine the sender's origin, establish an accurate incident timeline, assess potential impact, and strengthen email filtering controls to prevent future incidents.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Forensic Ethics & Legal Considerations -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Governance</span>
+        <h2 class="section-title">Forensic Ethics &amp; Legal Considerations</h2>
+      </div>
+      <div class="card">
+        <p class="card-text" style="margin-bottom:0.75rem;">
+          Digital investigators must uphold strict standards including <strong>legal authorization</strong>, <strong>privacy protection</strong>, <strong>confidentiality</strong>, <strong>evidence integrity</strong>, <strong>accurate documentation</strong>, and <strong>court admissibility</strong>.
+        </p>
+        <p style="font-size:0.82rem; color:var(--text-muted);">Note: Specific legal requirements depend on the applicable jurisdiction and case.</p>
+      </div>
+    </section>
+
+    <!-- 10. Interactive Knowledge Check (10 MCQs) -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Knowledge Check</span>
+        <h2 class="section-title">Digital Forensics Quiz (10 Questions)</h2>
+      </div>
+      <div class="quiz-box">
+        <div class="progress-track"><div class="progress-fill" id="forensicsQuizBar" style="width:10%"></div></div>
+        <div id="forensicsQuizContainer"></div>
+      </div>
+    </section>
+
+    <!-- 11. Related Learning Modules -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Continue Learning</span>
+        <h2 class="section-title">Related CyberX Learning Modules</h2>
+      </div>
+      <div class="grid-4">
+        <a href="module-01.html" class="card"><div class="card-title">Module 01</div><p class="card-text">Introduction to Cybersecurity</p></a>
+        <a href="module-02.html" class="card"><div class="card-title">Module 02</div><p class="card-text">CIA Triad and AAA</p></a>
+        <a href="module-03.html" class="card"><div class="card-title">Module 03</div><p class="card-text">Threats, Vulnerabilities &amp; Risks</p></a>
+        <a href="module-04.html" class="card"><div class="card-title">Module 04</div><p class="card-text">Network Security</p></a>
+        <a href="module-05.html" class="card"><div class="card-title">Module 05</div><p class="card-text">Information Security</p></a>
+        <a href="module-06.html" class="card"><div class="card-title">Module 06</div><p class="card-text">Web Security Basics</p></a>
+        <a href="module-07.html" class="card"><div class="card-title">Module 07</div><p class="card-text">Digital Privacy</p></a>
+      </div>
+    </section>
+
+    <!-- 12. Final CTA -->
+    <section class="section">
+      <div class="card" style="text-align:center; padding:2.5rem 1.5rem;">
+        <h2 style="font-size:2rem; margin-bottom:0.65rem;">Every Digital Trace Tells a Story.</h2>
+        <p class="card-text" style="max-width:580px; margin:0 auto 1.5rem;">
+          Develop your understanding of digital investigations, evidence preservation and forensic analysis to strengthen your cybersecurity knowledge.
+        </p>
+        <a href="learn.html" class="btn btn-primary">Start Learning <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Forensics Detail Modal -->
+  <div id="forensicModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button id="closeForensicModal" class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="forensicModalBody"></div>
+    </div>
+  </div>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" title="Scroll to Top"><i class="fa-solid fa-arrow-up"></i></button>
+  <footer class="cyberx-footer">
+    <div class="footer-top-brand">
+      <div>
+        <div class="footer-brand-title"><i class="fa-solid fa-shield-halved"></i> CyberX</div>
+        <div class="footer-tagline">Learn. Understand. Secure. Defend.</div>
+      </div>
+      <p class="footer-brand-desc">
+        Explore cybersecurity concepts, understand digital threats, and develop the knowledge needed to navigate today's digital world safely.
+      </p>
+    </div>
+
+    <div class="footer-nav-grid">
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Cybersecurity</h4>
+        <ul class="footer-links">
+          <li><a href="threats.html">Threats</a></li>
+          <li><a href="crypto.html">Cryptography</a></li>
+          <li><a href="tools.html">Security Tools</a></li>
+          <li><a href="forensics.html">Digital Forensics</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.linkedin.com/in/abdur-rehman-0a5655318" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+          <li><a href="https://github.com/Abdurrehmang-ithub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a></li>
+          <li><a href="https://abdurrehman-portfolio-gamma.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-briefcase"></i> Portfolio</a></li>
+          <li><a href="mailto:[YOUR_EMAIL_ADDRESS]"><i class="fa-solid fa-envelope"></i> Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 CyberX. All rights reserved.</span>
+      <span><i class="fa-solid fa-shield-halved" style="color:#00d4ff;"></i> Developed as an Academic Project at <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer">Air University</a>, <a href="https://sk.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="badge badge-emerald">Bahu Campus, Shorkot Cantt ↗</a>.</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/forensics.js"></script>
+  <script src="js/search.js"></script>
+<script src="js/cursor.js"></script>
+</body>
+</html>

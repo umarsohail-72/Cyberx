@@ -1,0 +1,66 @@
+/* ==========================================================================
+   CyberX - Cyber Threats Page Stylesheet
+   ========================================================================== */
+
+.threat-hero-visual {
+  background: linear-gradient(145deg, rgba(16, 36, 61, 0.9), rgba(9, 13, 20, 0.95));
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  text-align: center;
+  box-shadow: var(--shadow-glow);
+}
+
+.threat-hero-visual i {
+  font-size: 4.5rem;
+  color: var(--accent-rose);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.threat-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.threat-sublist {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.threat-sublist li {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+.prevention-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.prevention-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.prevention-item i {
+  color: var(--accent-emerald);
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}

@@ -1,0 +1,66 @@
+/* ==========================================================================
+   CyberX - Industry Arsenal (Tools & Resources) Stylesheet
+   ========================================================================== */
+
+.tools-search-row {
+  display: flex;
+  gap: 0.75rem;
+  max-width: 560px;
+  margin-top: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.tools-filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.tools-filter-btns {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.tool-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tool-features {
+  list-style: none;
+  padding: 0;
+  margin: 0.85rem 0 1.25rem;
+}
+
+.tool-features li {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tool-features li i {
+  color: var(--accent-emerald);
+  font-size: 0.75rem;
+}
+
+.tool-card-actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.empty-tools-state {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  background: var(--bg-card);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+}

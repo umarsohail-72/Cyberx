@@ -1,0 +1,88 @@
+/* ==========================================================================
+   CyberX - Cryptography Page Stylesheet
+   ========================================================================== */
+
+.crypto-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.flow-step {
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--electric-cyan);
+  font-weight: 600;
+}
+
+.flow-arrow {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.crypto-table-wrap {
+  overflow-x: auto;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.crypto-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.crypto-table th,
+.crypto-table td {
+  padding: 0.9rem 1.15rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.crypto-table th {
+  background: var(--bg-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--electric-cyan);
+}
+
+.crypto-table tr:last-child td {
+  border-bottom: none;
+}
+
+.cipher-tool-box {
+  background: linear-gradient(145deg, rgba(16, 36, 61, 0.92), rgba(9, 13, 20, 0.96));
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--electric-cyan);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.38);
+}
+
+.cipher-tool-box textarea.form-control {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  background: var(--bg-terminal);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  resize: vertical;
+}
+
+.cipher-tool-box textarea#cipherOutput {
+  color: var(--electric-cyan);
+  border-color: var(--border-strong);
+}

@@ -1,0 +1,360 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Understand symmetric and asymmetric cryptography, hashing, digital signatures, algorithm comparisons, and try our interactive Caesar Cipher tool." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://cyberx-eight.vercel.app/crypto.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cyberx-eight.vercel.app/crypto.html" />
+  <meta property="og:description" content="Understand symmetric and asymmetric cryptography, hashing, digital signatures, algorithm comparisons, and try our interactive Caesar Cipher tool." />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <title>Cryptography | CyberX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/quiz.css" />
+  <link rel="stylesheet" href="css/crypto.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/cursor.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand"><i class="fa-solid fa-shield-halved"></i> Cyber<span class="accent">X</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link" title="Home"><i class="fa-solid fa-house"></i></a>
+        <a href="learn.html" class="nav-link">Learn</a>
+        <a href="threats.html" class="nav-link">Threats</a>
+        <a href="crypto.html" class="nav-link active">Crypto</a>
+        <a href="tools.html" class="nav-link">Tools</a>
+        <a href="forensics.html" class="nav-link">Forensics</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="padding:0.32rem 0.65rem; font-size:0.74rem; white-space:nowrap;" title="Visit Air University Islamabad"><i class="fa-solid fa-building-columns"></i> Visit AU</a>
+        <div class="search-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="globalSearchInput" class="search-input" placeholder="Search..." autocomplete="off" />
+          <div id="globalSearchResults" class="search-results-dropdown"></div>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="Toggle Dark/Light Mode"><i class="fa-solid fa-moon"></i></button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" title="Menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="fade-in-up">
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div style="position:relative; z-index:2;">
+        <span class="section-tag">Encryption • Hashing • Digital Signatures</span>
+        <h1 class="hero-title">Protect Information Through the <span>Power of Cryptography.</span></h1>
+        <p class="hero-desc">
+          Explore how cryptography protects digital information through encryption, decryption, hashing and digital signatures. Understand the foundations of secure communication and modern data protection.
+        </p>
+        <div class="hero-cta">
+          <a href="#what-is-crypto" class="btn btn-primary">Explore Cryptography <i class="fa-solid fa-arrow-down"></i></a>
+          <a href="#cipher-tool" class="btn btn-outline">Try Interactive Tools</a>
+        </div>
+      </div>
+      <div class="card" style="position:relative; z-index:2; text-align:center; padding:2rem;">
+        <i class="fa-solid fa-lock" style="font-size:4rem; color:var(--electric-cyan); margin-bottom:1rem;"></i>
+        <h3 style="margin-bottom:0.4rem;">End-to-End Data Protection</h3>
+        <p class="card-text">Symmetric • Asymmetric • SHA-256 • Digital Signatures</p>
+      </div>
+    </section>
+
+    <!-- 2. What Is Cryptography? -->
+    <section class="section" id="what-is-crypto">
+      <div class="section-header">
+        <span class="section-tag">Introduction</span>
+        <h2 class="section-title">What Is Cryptography?</h2>
+        <p class="section-subtitle">
+          Cryptography is the science of securing information by transforming readable data (<strong>Plaintext</strong>) into unreadable data (<strong>Ciphertext</strong>) so only authorized parties can access it.
+        </p>
+      </div>
+      <div class="crypto-flow">
+        <span class="flow-step">Plaintext</span><span class="flow-arrow">→</span>
+        <span class="flow-step">Encryption</span><span class="flow-arrow">→</span>
+        <span class="flow-step">Ciphertext</span><span class="flow-arrow">→</span>
+        <span class="flow-step">Decryption</span><span class="flow-arrow">→</span>
+        <span class="flow-step">Plaintext</span>
+      </div>
+    </section>
+
+    <!-- 3. Objectives of Cryptography -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Core Goals</span>
+        <h2 class="section-title">Objectives of Cryptography</h2>
+      </div>
+      <div class="grid-4">
+        <div class="card"><div class="card-title">Confidentiality</div><p class="card-text">Ensures that information is accessible only to authorized people.</p></div>
+        <div class="card"><div class="card-title">Integrity</div><p class="card-text">Helps detect unauthorized modification of information.</p></div>
+        <div class="card"><div class="card-title">Authentication</div><p class="card-text">Helps verify the identity of users or communicating parties.</p></div>
+        <div class="card"><div class="card-title">Non-Repudiation</div><p class="card-text">Provides evidence supporting the origin and integrity of a digital message.</p></div>
+      </div>
+    </section>
+
+    <!-- 4. Types of Cryptography -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Three Pillars</span>
+        <h2 class="section-title">Types of Cryptography</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-title">A. Symmetric-Key <span class="badge">1 Shared Key</span></div>
+          <p class="card-text" style="margin-bottom:0.75rem;">Uses the <strong>same secret key</strong> for both encryption and decryption. Fast and ideal for bulk data (e.g., <strong>AES</strong>; legacy: DES, 3DES).</p>
+          <div class="crypto-flow" style="padding:0.75rem; font-size:0.78rem;">
+            <span>Plaintext</span> → <span>[Secret Key]</span> → <span>Ciphertext</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">B. Asymmetric-Key <span class="badge">2 Keys</span></div>
+          <p class="card-text" style="margin-bottom:0.75rem;">Uses a <strong>Public Key</strong> to encrypt and a <strong>Private Key</strong> to decrypt (e.g., <strong>RSA, ECC, Diffie-Hellman</strong>).</p>
+          <div class="crypto-flow" style="padding:0.75rem; font-size:0.78rem;">
+            <span>Public Key (Encrypt)</span> ↔ <span>Private Key (Decrypt)</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">C. Hash Functions <span class="badge badge-emerald">One-Way</span></div>
+          <p class="card-text" style="margin-bottom:0.75rem;">One-way transformation producing a fixed-length digest for integrity (e.g., <strong>SHA-256, SHA-3</strong>; legacy: MD5).</p>
+          <div class="crypto-flow" style="padding:0.75rem; font-size:0.78rem;">
+            <span>Input Data</span> → <span>Hash Function</span> → <span>Hash Digest</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Cryptographic Techniques -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Building Blocks</span>
+        <h2 class="section-title">Cryptographic Techniques</h2>
+      </div>
+      <div class="grid-3" id="techniquesGrid"></div>
+    </section>
+
+    <!-- 6. Encryption Algorithms Comparison -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Reference Table</span>
+        <h2 class="section-title">Encryption Algorithms Comparison</h2>
+      </div>
+      <div class="crypto-table-wrap">
+        <table class="crypto-table">
+          <thead>
+            <tr><th>Algorithm</th><th>Type</th><th>Main Purpose</th><th>Security Status</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>AES</strong></td><td>Symmetric</td><td>Data encryption</td><td><span class="badge badge-emerald">Recommended</span></td></tr>
+            <tr><td><strong>DES</strong></td><td>Symmetric</td><td>Historical data encryption</td><td><span class="badge" style="color:var(--accent-rose);">Insecure</span></td></tr>
+            <tr><td><strong>RSA</strong></td><td>Asymmetric</td><td>Public-key cryptography</td><td>Depends on secure key sizes</td></tr>
+            <tr><td><strong>ECC</strong></td><td>Asymmetric</td><td>Public-key cryptography</td><td><span class="badge badge-emerald">Widely used</span></td></tr>
+            <tr><td><strong>SHA-256</strong></td><td>Hash Function</td><td>Integrity verification</td><td><span class="badge badge-emerald">Recommended</span></td></tr>
+            <tr><td><strong>MD5</strong></td><td>Hash Function</td><td>Historical hashing</td><td><span class="badge" style="color:var(--accent-rose);">Insecure</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:0.82rem; color:var(--text-muted); margin-top:0.65rem;">Note: Algorithm selection depends on the application, implementation, and security requirements.</p>
+    </section>
+
+    <!-- 7. Interactive Encryption & Decryption Tool (Caesar Cipher Demo) -->
+    <section class="section" id="cipher-tool">
+      <div class="section-header">
+        <span class="section-tag">Hands-On Demo</span>
+        <h2 class="section-title">Interactive Caesar Cipher Demonstration</h2>
+        <p class="section-subtitle">
+          <strong>Educational Notice:</strong> Caesar Cipher is a historical educational cipher only—never use it to protect real passwords or confidential data.
+        </p>
+      </div>
+      <div class="cipher-tool-box">
+        <div class="grid-2">
+          <div>
+            <div class="form-group">
+              <label class="form-label" for="cipherInput">Input Text</label>
+              <textarea id="cipherInput" class="form-control" rows="3" placeholder="Enter sample text (e.g., Hello CyberX)..."></textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cipherShift">Shift Value (1 – 25)</label>
+              <input type="number" id="cipherShift" class="form-control" value="3" min="1" max="25" style="max-width:140px;" />
+            </div>
+            <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+              <button id="encryptBtn" class="btn btn-primary">Encrypt</button>
+              <button id="decryptBtn" class="btn btn-outline">Decrypt</button>
+              <button id="copyCipherBtn" class="btn btn-outline">Copy Output</button>
+              <button id="clearCipherBtn" class="btn btn-outline">Clear</button>
+            </div>
+            <p id="cipherStatus" class="mono" style="margin-top:0.75rem; font-size:0.84rem;"></p>
+          </div>
+          <div>
+            <label class="form-label" for="cipherOutput">Output Result</label>
+            <textarea id="cipherOutput" class="form-control" rows="5" readonly placeholder="Encrypted or decrypted text will appear here..."></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Digital Signature Section -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Authenticity</span>
+        <h2 class="section-title">How Digital Signatures Work</h2>
+        <p class="section-subtitle">A digital signature proves who sent a message and guarantees it was not altered in transit. The sender signs with their <strong>Private Key</strong>, and anyone can verify it using the sender's <strong>Public Key</strong>.</p>
+      </div>
+      <div class="crypto-flow">
+        <span class="flow-step">Message</span><span class="flow-arrow">→</span>
+        <span class="flow-step">Hash</span><span class="flow-arrow">→</span>
+        <span class="flow-step">Sign with Private Key</span><span class="flow-arrow">→</span>
+        <span class="flow-step">Digital Signature</span>
+      </div>
+    </section>
+
+    <!-- 9. Cryptanalysis & Cryptographic Attacks -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Defensive Awareness</span>
+        <h2 class="section-title">Cryptanalysis &amp; Cryptographic Attacks</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-title">Brute-Force Attack</div><p class="card-text">Trying every possible key. <strong>Defense:</strong> Use long key sizes (e.g., AES-256).</p></div>
+        <div class="card"><div class="card-title">Dictionary Attack</div><p class="card-text">Testing common words/passwords. <strong>Defense:</strong> Use strong passphrases and salting.</p></div>
+        <div class="card"><div class="card-title">Frequency Analysis</div><p class="card-text">Studying letter frequencies in simple ciphers. <strong>Defense:</strong> Use modern block ciphers like AES.</p></div>
+        <div class="card"><div class="card-title">Known-Plaintext</div><p class="card-text">Using known input-output pairs to analyze weak ciphers. <strong>Defense:</strong> Avoid legacy algorithms.</p></div>
+        <div class="card"><div class="card-title">Chosen-Plaintext</div><p class="card-text">Analyzing ciphertexts of chosen inputs. <strong>Defense:</strong> Use randomized IVs/nonces.</p></div>
+        <div class="card"><div class="card-title">Side-Channel Attacks</div><p class="card-text">Measuring timing or power usage. <strong>Defense:</strong> Constant-time cryptographic implementations.</p></div>
+      </div>
+    </section>
+
+    <!-- 10. Real-World Applications -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">In Practice</span>
+        <h2 class="section-title">Real-World Applications</h2>
+      </div>
+      <div class="grid-4">
+        <div class="card"><div class="card-title">HTTPS Websites</div><p class="card-text">TLS encryption secures web browsing.</p></div>
+        <div class="card"><div class="card-title">Online Banking</div><p class="card-text">Protects financial transactions.</p></div>
+        <div class="card"><div class="card-title">Digital Payments</div><p class="card-text">Secures card &amp; mobile payments.</p></div>
+        <div class="card"><div class="card-title">Secure Messaging</div><p class="card-text">End-to-end encrypted chats.</p></div>
+        <div class="card"><div class="card-title">Password Storage</div><p class="card-text">Salted cryptographic hashing.</p></div>
+        <div class="card"><div class="card-title">Cloud Security</div><p class="card-text">Encrypts stored cloud data.</p></div>
+        <div class="card"><div class="card-title">Digital Certificates</div><p class="card-text">Verifies server identities.</p></div>
+        <div class="card"><div class="card-title">Software Integrity</div><p class="card-text">SHA-256 checksums &amp; signatures.</p></div>
+      </div>
+    </section>
+
+    <!-- 11. Interactive Knowledge Check (10 MCQs) -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Knowledge Check</span>
+        <h2 class="section-title">Cryptography Quiz (10 Questions)</h2>
+      </div>
+      <div class="quiz-box">
+        <div class="progress-track"><div class="progress-fill" id="cryptoQuizBar" style="width:10%"></div></div>
+        <div id="cryptoQuizContainer"></div>
+      </div>
+    </section>
+
+    <!-- 12. Related Learning Modules -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">Continue Learning</span>
+        <h2 class="section-title">Related CyberX Learning Modules</h2>
+      </div>
+      <div class="grid-4">
+        <a href="module-01.html" class="card"><div class="card-title">Module 01</div><p class="card-text">Introduction to Cybersecurity</p></a>
+        <a href="module-02.html" class="card"><div class="card-title">Module 02</div><p class="card-text">CIA Triad and AAA</p></a>
+        <a href="module-03.html" class="card"><div class="card-title">Module 03</div><p class="card-text">Threats, Vulnerabilities &amp; Risks</p></a>
+        <a href="module-04.html" class="card"><div class="card-title">Module 04</div><p class="card-text">Network Security</p></a>
+        <a href="module-05.html" class="card"><div class="card-title">Module 05</div><p class="card-text">Information Security</p></a>
+        <a href="module-06.html" class="card"><div class="card-title">Module 06</div><p class="card-text">Web Security Basics</p></a>
+        <a href="module-07.html" class="card"><div class="card-title">Module 07</div><p class="card-text">Digital Privacy</p></a>
+      </div>
+    </section>
+
+    <!-- 13. Final CTA -->
+    <section class="section">
+      <div class="card" style="text-align:center; padding:2.5rem 1.5rem;">
+        <h2 style="font-size:2rem; margin-bottom:0.65rem;">Understand Encryption. Strengthen Digital Security.</h2>
+        <p class="card-text" style="max-width:580px; margin:0 auto 1.5rem;">
+          Build your understanding of cryptography and discover how secure communication protects the digital world.
+        </p>
+        <a href="learn.html" class="btn btn-primary">Continue Learning <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Technique Detail Modal -->
+  <div id="techModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button id="closeTechModal" class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="techModalBody"></div>
+    </div>
+  </div>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" title="Scroll to Top"><i class="fa-solid fa-arrow-up"></i></button>
+  <footer class="cyberx-footer">
+    <div class="footer-top-brand">
+      <div>
+        <div class="footer-brand-title"><i class="fa-solid fa-shield-halved"></i> CyberX</div>
+        <div class="footer-tagline">Learn. Understand. Secure. Defend.</div>
+      </div>
+      <p class="footer-brand-desc">
+        Explore cybersecurity concepts, understand digital threats, and develop the knowledge needed to navigate today's digital world safely.
+      </p>
+    </div>
+
+    <div class="footer-nav-grid">
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Cybersecurity</h4>
+        <ul class="footer-links">
+          <li><a href="threats.html">Threats</a></li>
+          <li><a href="crypto.html">Cryptography</a></li>
+          <li><a href="tools.html">Security Tools</a></li>
+          <li><a href="forensics.html">Digital Forensics</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.linkedin.com/in/abdur-rehman-0a5655318" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+          <li><a href="https://github.com/Abdurrehmang-ithub" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a></li>
+          <li><a href="https://abdurrehman-portfolio-gamma.vercel.app/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-briefcase"></i> Portfolio</a></li>
+          <li><a href="mailto:[YOUR_EMAIL_ADDRESS]"><i class="fa-solid fa-envelope"></i> Email</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 CyberX. All rights reserved.</span>
+      <span><i class="fa-solid fa-shield-halved" style="color:#00d4ff;"></i> Developed as an Academic Project at <a href="https://www.au.edu.pk/" target="_blank" rel="noopener noreferrer">Air University</a>, <a href="https://sk.au.edu.pk/" target="_blank" rel="noopener noreferrer" class="badge badge-emerald">Bahu Campus, Shorkot Cantt ↗</a>.</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/crypto.js"></script>
+  <script src="js/search.js"></script>
+<script src="js/cursor.js"></script>
+</body>
+</html>

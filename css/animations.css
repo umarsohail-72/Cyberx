@@ -1,0 +1,71 @@
+/* ==========================================================================
+   CyberX - Smooth Cybersecurity Animations
+   ========================================================================== */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), 0 0 18px rgba(0, 212, 255, 0.14);
+  }
+  50% {
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), 0 0 30px rgba(0, 212, 255, 0.32);
+  }
+}
+
+@keyframes floatIcon {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes borderGlow {
+  0%, 100% {
+    border-color: rgba(136, 204, 20, 0.55);
+    box-shadow: 0 0 18px rgba(136, 204, 20, 0.16);
+  }
+  50% {
+    border-color: rgba(255, 62, 62, 0.65);
+    box-shadow: 0 0 24px rgba(255, 62, 62, 0.22);
+  }
+}
+
+@keyframes argbRedGlow {
+  0%, 100% {
+    border-color: rgba(255, 40, 40, 0.45);
+    box-shadow: 0 0 12px rgba(255, 40, 40, 0.25), inset 0 0 8px rgba(255, 40, 40, 0.1);
+  }
+  50% {
+    border-color: rgba(255, 62, 62, 0.95);
+    box-shadow: 0 0 26px rgba(255, 40, 40, 0.55), inset 0 0 14px rgba(255, 40, 40, 0.22);
+  }
+}
+
+.navbar:hover {
+  animation: argbRedGlow 1.8s ease-in-out infinite;
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease-out both;
+}
+
+.terminal-window {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+.card:hover {
+  animation: borderGlow 2.2s ease-in-out infinite;
+}
+
+.card:hover .card-icon,
+.card:hover .tool-logo-banner img {
+  animation: floatIcon 1.2s ease-in-out infinite;
+}
